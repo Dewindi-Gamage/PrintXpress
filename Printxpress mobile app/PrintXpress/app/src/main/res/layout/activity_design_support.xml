@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/background"
+        android:scaleType="centerCrop" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/main"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="20dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#CCFFFFFF"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/backButton"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:text="←"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B365D"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Design Support"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="#C62828"
+                    android:layout_marginBottom="20dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Print File Requirements\n\n• File types: PDF, PNG, JPG\n• Recommended resolution: 300 DPI\n• Preferred color format: CMYK\n• Keep important text away from edges\n• Add 3mm bleed margin for cutting\n• Use clear, high-quality images\n\nColor Format Guide\n\n• CMYK is best for printing\n• RGB is mainly for screens\n• Convert designs to CMYK before final printing\n\nBleed Margin Guide\n\nBleed is extra space around your design. It helps avoid white edges after cutting. Add at least 3mm bleed on all sides.\n\nFAQs\n\nQ: Can I upload artwork from my phone?\nA: Yes, but high-resolution artwork gives better print quality.\n\nQ: Can I add custom text?\nA: Yes. Use the custom text/design note box before adding to cart.\n\nQ: Can I change my design after ordering?\nA: You can request changes before printing begins.\n\nCustomer Support\n\nPhone: 077 964 5977\nEmail: tharushidewindi2003@gmail.com\nLocation: Kurunegala"
+                    android:textSize="16sp"
+                    android:textColor="#000000"
+                    android:lineSpacingExtra="6dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>
